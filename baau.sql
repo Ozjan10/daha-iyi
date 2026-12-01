@@ -316,20 +316,7 @@ ORDER BY --laz;mi sütunlar  desc asc ajbdvqwdvu 57854656  dwqwd ;
 SELECT COUNT(*)
 FROM empoyes 
 GROUP BY
-HAVING COUNT(
-
-
-
-
-
-
-
-
-
-
-
-
-
+HAVING C
 
 
 
